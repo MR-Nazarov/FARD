@@ -42,13 +42,14 @@ keywords:
   - MRI acceleration
   - multi-contrast
 
-# Accepted; awaiting publication. TODO: add doi, volume and pages once it appears.
 preferred-citation:
   type: article
   title: Multi-Contrast MRI Acceleration via Post-Reconstruction Fusion
   journal: Medical Image Analysis
-  year: 2026
-  status: in-press
+  volume: 115
+  start: 104297  # article number
+  year: 2027
+  doi: 10.1016/j.media.2026.104297
   authors:
     - family-names: Nazarov
       given-names: Alexander

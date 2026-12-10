@@ -11,8 +11,8 @@ registration pipeline, and the robustness experiments (motion, ghosting,
 misregistration, lesion-leakage).
 
 Two datasets are supported. **BRATS** (public) is stored as `.npy` slices;
-**SHEBA** is clinical DICOM and is not redistributable, so the SHEBA path is
-provided as code and configuration only.
+**SHEBA** is clinical DICOM; the paired scans are released on Zenodo (see
+*Data* below).
 
 ## Install
 
@@ -31,9 +31,9 @@ paths run on CPU.
 **BRATS** is public — BraTS-GLI 2024, obtained from the challenge organisers.
 
 **SHEBA** is the prospectively acquired clinical cohort described in the paper:
-10 subjects, three contrasts each, paired accelerated and high-resolution. A
-de-identified release is being prepared; this section will carry the link once it
-is deposited. Until then the SHEBA path here is code and configuration only.
+10 healthy volunteers, three contrasts each (T1, T2, FLAIR), paired accelerated
+and reference scans. It is available on Zenodo,
+[doi:10.5281/zenodo.22692563](https://doi.org/10.5281/zenodo.22692563).
 
 ## Point it at your data
 
@@ -175,14 +175,16 @@ config it is given. `python scripts/check_secrets.py` checks for slips.
 ## Citation
 
 ```bibtex
-@article{nazarov2026multicontrast,
+@article{nazarov2027multicontrast,
   title   = {Multi-Contrast MRI Acceleration via Post-Reconstruction Fusion},
   author  = {Nazarov, Alexander and Kiryati, Nahum and Roizen, Dani and
              Kerpel, Ariel and Hoffmann, Chen and Greenberg, Gahl and
              Mayer, Arnaldo},
   journal = {Medical Image Analysis},
-  year    = {2026},
-  note    = {In press}
+  volume  = {115},
+  pages   = {104297},
+  year    = {2027},
+  doi     = {10.1016/j.media.2026.104297}
 }
 ```
 
